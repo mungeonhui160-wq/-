@@ -1,0 +1,25 @@
+/* 기본 배경색 (800px 초과 시) */
+body {
+    background-color: white;
+    transition: background-color 0.3s ease; /* 색상 변경을 부드럽게 */
+}
+
+/* 800px 이하 */
+@media (max-width: 800px) {
+    body { background-color: lightblue; }
+}
+
+/* 700px 이하 */
+@media (max-width: 700px) {
+    body { background-color: lightgreen; }
+}
+
+/* 600px 이하 */
+@media (max-width: 600px) {
+    body { background-color: lightcoral; }
+}
+
+/* 400px 이하 */
+@media (max-width: 400px) {
+    body { background-color: lightgoldenrodyellow; }
+}
